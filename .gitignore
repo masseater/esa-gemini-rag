@@ -1,0 +1,7 @@
+.specstory
+node_modules/
+dist/
+.env*
+!.env.example
+.uploaded-files.json
+downloads/

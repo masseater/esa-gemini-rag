@@ -1,0 +1,10 @@
+{
+  "$schema": "https://unpkg.com/knip@latest/schema.json",
+  "project": ["**/*.ts"],
+  "ignore": [],
+  "ignoreBinaries": [],
+  "ignoreDependencies": [
+    "pino-pretty"
+  ],
+  "ignoreExportsUsedInFile": true
+}
